@@ -13,7 +13,7 @@ task.spawn(function()
   end
   local hs = game:GetService("HttpService")
   local origin, terms, file = "https://adorablewhale.world", "2026-10-01.1", "INSUI/cloud/access.json"
-  local version = "2.7.2"
+  local version = "2.7.3"
   local function readAccess()
     local ok, value = pcall(function() return isfile(file) and hs:JSONDecode(readfile(file)) or nil end)
     return ok and type(value) == "table" and value or {}
