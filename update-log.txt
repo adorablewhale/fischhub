@@ -1,3 +1,10 @@
+fischhub 2.7.3
+- instant catch is instant again: a fisch update broke the quick way it finds the reel, so every catch was waiting on a slower scan. fixed, tested in game.
+- boss fights no longer spam "table index is NaN" errors.
+- fixed fischhub sometimes closing by itself mid-session (one bad frame could make it think you left the game).
+- when fisch moves you to a new server (update shutdowns), fischhub loads itself again and keeps fishing. uses the "auto rejoin" toggle.
+- treasure and sunken chests open without needing roblox focused (falls back to pressing E).
+
 fischhub 2.7.2
 - loading is now served from adorablewhale.world after you accept the agreement and keep reporting on. the loadstring is the same one you already run.
 - a new version gives you 24 hours. after that an old loader stops and tells you to rerun the loadstring to get the current one.
